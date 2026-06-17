@@ -1,0 +1,24 @@
+node_modules/
+.env
+.env.local
+
+# Cypress
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+cypress/reports/
+
+# Playwright
+playwright/reports/
+playwright-report/
+test-results/
+playwright/.cache/
+playwright/.auth/user.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
